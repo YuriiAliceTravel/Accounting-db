@@ -1,0 +1,118 @@
+[
+  {
+    "Code": "AUT",
+    "TranslateName": "АВСТРИЯ"
+  },
+  {
+    "Code": "BEL",
+    "TranslateName": "БЕЛЬГИЯ"
+  },
+  {
+    "Code": "BGR",
+    "TranslateName": "БОЛГАРИЯ"
+  },
+  {
+    "Code": "CHE",
+    "TranslateName": "ШВЕЙЦАРИЯ"
+  },
+  {
+    "Code": "D",
+    "TranslateName": "ГЕРМАНИЯ"
+  },
+  {
+    "Code": "Deutsch",
+    "TranslateName": "ГЕРМАНИЯ"
+  },
+  {
+    "Code": "ESP",
+    "TranslateName": "ИСПАНИЯ"
+  },
+  {
+    "Code": "EST",
+    "TranslateName": "ЭСТОНИЯ"
+  },
+  {
+    "Code": "FIN",
+    "TranslateName": "ФИНЛЯНДИЯ"
+  },
+  {
+    "Code": "FRA",
+    "TranslateName": "ФРАНЦИЯ"
+  },
+  {
+    "Code": "GBR",
+    "TranslateName": "ВЕЛИКОБРИТАНИЯ"
+  },
+  {
+    "Code": "GRC",
+    "TranslateName": "ГРЕЦИЯ"
+  },
+  {
+    "Code": "HRV",
+    "TranslateName": "ХОРВАТИЯ"
+  },
+  {
+    "Code": "HUN",
+    "TranslateName": "ВЕНГРИЯ"
+  },
+  {
+    "Code": "ITA",
+    "TranslateName": "ИТАЛИЯ"
+  },
+  {
+    "Code": "KOR",
+    "TranslateName": "КОРЕЯ"
+  },
+  {
+    "Code": "LTU",
+    "TranslateName": "ЛИТВА"
+  },
+  {
+    "Code": "LUX",
+    "TranslateName": "ЛЮКСЕМБУРГ"
+  },
+  {
+    "Code": "LVA",
+    "TranslateName": "ЛАТВИЯ"
+  },
+  {
+    "Code": "MEX",
+    "TranslateName": "МЕКСИКА"
+  },
+  {
+    "Code": "NLD",
+    "TranslateName": "НИДЕРЛАНДЫ"
+  },
+  {
+    "Code": "NOR",
+    "TranslateName": "НОРВЕГИЯ"
+  },
+  {
+    "Code": "PER",
+    "TranslateName": "ПЕРУ"
+  },
+  {
+    "Code": "POL",
+    "TranslateName": "ПОЛЬША"
+  },
+  {
+    "Code": "PRT",
+    "TranslateName": "ПОРТУГАЛИЯ"
+  },
+  {
+    "Code": "SVK",
+    "TranslateName": "СЛОВАКИЯ"
+  },
+  {
+    "Code": "SVN",
+    "TranslateName": "СЛОВЕНИЯ"
+  },
+  {
+    "Code": "TUR",
+    "TranslateName": "ТУРЦИЯ"
+  },
+  {
+    "Code": "USA",
+    "TranslateName": "США"
+  }
+]

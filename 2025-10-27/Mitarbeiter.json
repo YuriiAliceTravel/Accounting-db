@@ -1,0 +1,320 @@
+[
+  {
+    "Sotr Id": "AA",
+    "NameVorName": "Anna Akulich",
+    "Phone": null,
+    "Passwort": "789456"
+  },
+  {
+    "Sotr Id": "AAA",
+    "NameVorName": "Anna Aleksieieva",
+    "Phone": null,
+    "Passwort": "29062004"
+  },
+  {
+    "Sotr Id": "AB",
+    "NameVorName": "Alena Butysheva",
+    "Phone": null,
+    "Passwort": "987654321"
+  },
+  {
+    "Sotr Id": "AC",
+    "NameVorName": "Andrei Casperuc",
+    "Phone": null,
+    "Passwort": "1112"
+  },
+  {
+    "Sotr Id": "AE",
+    "NameVorName": "Anastasia Efimuc",
+    "Phone": null,
+    "Passwort": "1234567"
+  },
+  {
+    "Sotr Id": "AH",
+    "NameVorName": "Aigul Huffman",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "AK",
+    "NameVorName": "Alona Kolenchuk",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "AL",
+    "NameVorName": null,
+    "Phone": null,
+    "Passwort": null
+  },
+  {
+    "Sotr Id": "AN",
+    "NameVorName": "Anton Ernst",
+    "Phone": null,
+    "Passwort": "1989"
+  },
+  {
+    "Sotr Id": "ANN",
+    "NameVorName": "Anna Aleksieieva",
+    "Phone": null,
+    "Passwort": "2004"
+  },
+  {
+    "Sotr Id": "AP",
+    "NameVorName": "Anna Petrenko",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "AR",
+    "NameVorName": "Anna Raica",
+    "Phone": null,
+    "Passwort": "369258"
+  },
+  {
+    "Sotr Id": "AT",
+    "NameVorName": "Alice Tiker",
+    "Phone": null,
+    "Passwort": "789456"
+  },
+  {
+    "Sotr Id": "BG",
+    "NameVorName": "Bogdana Gaponova",
+    "Phone": null,
+    "Passwort": "7654321"
+  },
+  {
+    "Sotr Id": "DJ",
+    "NameVorName": "Danils Jegorovs",
+    "Phone": null,
+    "Passwort": "1111"
+  },
+  {
+    "Sotr Id": "DK",
+    "NameVorName": "Daria Kovalchuk",
+    "Phone": null,
+    "Passwort": "2004"
+  },
+  {
+    "Sotr Id": "EB",
+    "NameVorName": "Evgenia Bazhenova",
+    "Phone": null,
+    "Passwort": "123789"
+  },
+  {
+    "Sotr Id": "FU",
+    "NameVorName": "Feliks Umanskiy",
+    "Phone": null,
+    "Passwort": "1591"
+  },
+  {
+    "Sotr Id": "GK",
+    "NameVorName": "Kuleshov Georgyi",
+    "Phone": null,
+    "Passwort": "2001"
+  },
+  {
+    "Sotr Id": "GM",
+    "NameVorName": "Gocha Mchedlidze",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "GS",
+    "NameVorName": "Gabriele Solieri",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "HA",
+    "NameVorName": "Anastasia Haas",
+    "Phone": null,
+    "Passwort": "1995"
+  },
+  {
+    "Sotr Id": "HS",
+    "NameVorName": "Heghine Sahakyan",
+    "Phone": null,
+    "Passwort": "54321"
+  },
+  {
+    "Sotr Id": "JB",
+    "NameVorName": "Jörg Baumann",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "JS",
+    "NameVorName": null,
+    "Phone": null,
+    "Passwort": null
+  },
+  {
+    "Sotr Id": "KS",
+    "NameVorName": "Kamila Safina",
+    "Phone": null,
+    "Passwort": "1995"
+  },
+  {
+    "Sotr Id": "LY",
+    "NameVorName": "Lolita Yaromenko",
+    "Phone": null,
+    "Passwort": "1994"
+  },
+  {
+    "Sotr Id": "MK",
+    "NameVorName": "Malika Khalmuratova",
+    "Phone": null,
+    "Passwort": "1992"
+  },
+  {
+    "Sotr Id": "MM",
+    "NameVorName": "Marharyta Yakovenko",
+    "Phone": null,
+    "Passwort": "2000"
+  },
+  {
+    "Sotr Id": "MT",
+    "NameVorName": "Michael Tiker",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "MY",
+    "NameVorName": "\r\nMarharyta Yakovenko\r\nMarharyta Yakovenko",
+    "Phone": null,
+    "Passwort": "2000"
+  },
+  {
+    "Sotr Id": "NI",
+    "NameVorName": "Natalia Ilieva",
+    "Phone": null,
+    "Passwort": "7654321"
+  },
+  {
+    "Sotr Id": "NS",
+    "NameVorName": "Nerijus S",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "NT",
+    "NameVorName": "Nikita Tumanov",
+    "Phone": null,
+    "Passwort": "987654"
+  },
+  {
+    "Sotr Id": "OD",
+    "NameVorName": "Oleg Dubrovin",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "OW",
+    "NameVorName": "Olga Wiezorek",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "PK",
+    "NameVorName": "Polina Khanukaeva",
+    "Phone": null,
+    "Passwort": "987654321"
+  },
+  {
+    "Sotr Id": "RT",
+    "NameVorName": "Ricardas Taliun",
+    "Phone": null,
+    "Passwort": "987654321"
+  },
+  {
+    "Sotr Id": "RV",
+    "NameVorName": "Ruslan Vishnevskiy",
+    "Phone": null,
+    "Passwort": "020767"
+  },
+  {
+    "Sotr Id": "RY",
+    "NameVorName": "Yurii Rudnik",
+    "Phone": null,
+    "Passwort": "2001"
+  },
+  {
+    "Sotr Id": "SK",
+    "NameVorName": "Viacheslav Kirsanov",
+    "Phone": null,
+    "Passwort": "1312"
+  },
+  {
+    "Sotr Id": "SY",
+    "NameVorName": "Shokhsanam Yuldasheva",
+    "Phone": null,
+    "Passwort": "654987"
+  },
+  {
+    "Sotr Id": "TM",
+    "NameVorName": "Taisiya Medvedeva",
+    "Phone": null,
+    "Passwort": "123789"
+  },
+  {
+    "Sotr Id": "VF",
+    "NameVorName": "Victoria Fischer",
+    "Phone": null,
+    "Passwort": "1234567"
+  },
+  {
+    "Sotr Id": "VK",
+    "NameVorName": "Vladimir Kozin\r\nVladimir Kozin",
+    "Phone": null,
+    "Passwort": "1989"
+  },
+  {
+    "Sotr Id": "VKK",
+    "NameVorName": "Victoria Karayianni",
+    "Phone": null,
+    "Passwort": "15031966"
+  },
+  {
+    "Sotr Id": "VM",
+    "NameVorName": "Valeriia Meniailo",
+    "Phone": null,
+    "Passwort": "11111"
+  },
+  {
+    "Sotr Id": "VS",
+    "NameVorName": "Valeria Schwarz",
+    "Phone": null,
+    "Passwort": "12345"
+  },
+  {
+    "Sotr Id": "VV",
+    "NameVorName": "Vlada Vavilova",
+    "Phone": null,
+    "Passwort": "121212"
+  },
+  {
+    "Sotr Id": "XX",
+    "NameVorName": "XX",
+    "Phone": null,
+    "Passwort": null
+  },
+  {
+    "Sotr Id": "YL",
+    "NameVorName": "Yuliia Stoliarenko",
+    "Phone": null,
+    "Passwort": "2023"
+  },
+  {
+    "Sotr Id": "YR",
+    "NameVorName": "Yurii Rudnik",
+    "Phone": null,
+    "Passwort": "2001"
+  },
+  {
+    "Sotr Id": "YS",
+    "NameVorName": "Yusufkhan Saydikarimov",
+    "Phone": null,
+    "Passwort": "789456123"
+  }
+]

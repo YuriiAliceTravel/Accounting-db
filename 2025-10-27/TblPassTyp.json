@@ -1,0 +1,47 @@
+[
+  {
+    "TYP": "CHD",
+    "Ermaessigung": 30,
+    "Kriterien": "Kind 5J-12J"
+  },
+  {
+    "TYP": "GRP",
+    "Ermaessigung": 10,
+    "Kriterien": "ab 10 Person"
+  },
+  {
+    "TYP": "INF",
+    "Ermaessigung": 50,
+    "Kriterien": "Kleinkind 1J-5J"
+  },
+  {
+    "TYP": "JUN",
+    "Ermaessigung": 10,
+    "Kriterien": "Junior 12J-18J"
+  },
+  {
+    "TYP": "MR",
+    "Ermaessigung": 0,
+    "Kriterien": "Mann"
+  },
+  {
+    "TYP": "MRS",
+    "Ermaessigung": 0,
+    "Kriterien": "Frau"
+  },
+  {
+    "TYP": "SBH",
+    "Ermaessigung": 10,
+    "Kriterien": "nur mit Ausweis"
+  },
+  {
+    "TYP": "SEN",
+    "Ermaessigung": 10,
+    "Kriterien": "Alter oder Ausweis"
+  },
+  {
+    "TYP": "STD",
+    "Ermaessigung": 10,
+    "Kriterien": "bis 26"
+  }
+]

@@ -1,0 +1,740 @@
+[
+  {
+    "Carrier": "2A",
+    "Name": "RAYLWAY Germany",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "2M",
+    "Name": "Moldavian Airlines",
+    "Land": "Moldova",
+    "Memo": null
+  },
+  {
+    "Carrier": "2Q",
+    "Name": "Rusavia Int'l Aviatransport",
+    "Land": "Russia",
+    "Memo": null
+  },
+  {
+    "Carrier": "2U",
+    "Name": "Sun D'or International",
+    "Land": "Israel",
+    "Memo": null
+  },
+  {
+    "Carrier": "3C",
+    "Name": "Corporate Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "3M",
+    "Name": "Gulfstream International Airlines",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "3Q",
+    "Name": "China Yunnan Airlines",
+    "Land": "Moldova",
+    "Memo": null
+  },
+  {
+    "Carrier": "4L",
+    "Name": "Air Astana",
+    "Land": "Kazakstan",
+    "Memo": null
+  },
+  {
+    "Carrier": "5K",
+    "Name": "Odessa Airlines",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "5M",
+    "Name": "Sibaviatrans",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "6H",
+    "Name": "Israir Airlines",
+    "Land": "Israel",
+    "Memo": null
+  },
+  {
+    "Carrier": "6W",
+    "Name": "Saravia",
+    "Land": null,
+    "Memo": null
+  },
+  {
+    "Carrier": "7B",
+    "Name": "Kras Air - Krasnoyarskavia",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "7D",
+    "Name": "Donbass Eastern Ukranian Airlines",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "7K",
+    "Name": "Kogalymavia",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "7M",
+    "Name": "Tyumen Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "9U",
+    "Name": "Air Moldova",
+    "Land": "Moldova",
+    "Memo": null
+  },
+  {
+    "Carrier": "A3",
+    "Name": "Aegean Airlines",
+    "Land": "Griechenland",
+    "Memo": null
+  },
+  {
+    "Carrier": "A7",
+    "Name": "Astanair Kazakstan",
+    "Land": "Kazakstan",
+    "Memo": null
+  },
+  {
+    "Carrier": "AB",
+    "Name": "Air Berlin",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "AL",
+    "Name": "TransAvia Export",
+    "Land": "Belarus",
+    "Memo": null
+  },
+  {
+    "Carrier": "ALD",
+    "Name": "Air Lithuania",
+    "Land": "Litauen",
+    "Memo": null
+  },
+  {
+    "Carrier": "B/D-K",
+    "Name": "Dott-Kaufmann & KO",
+    "Land": "Deutschland",
+    "Memo": "Umbuchungs- Rücktritt, Stornogebühren - 10,- €\r\nBis 21 Tagen vor Abreise  - 15%,mind.10,-€ p.P.\r\nBis 10 Tagen vor Abreise - 30%,mind.15,-€ p.P.\r\nBis 7 Tagen vor Abreise - 50%,mind.20,-€ p.P.\r\nAb 5 Tagen vor Abreise - 75%,mind.25,-€ p.P.\r\nBei Absage 1 Tag vor der Abreise oder\r\nbei Nichterscheinen zur Abfahrt - 100% vom Reisepreis"
+  },
+  {
+    "Carrier": "B/DT",
+    "Name": "Deutsche Touring GmbH",
+    "Land": "Deutschland",
+    "Memo": "Rücktritt, Stornogebühren\r\nBis 21 Tagen vor Abreise  - 15%,mind.10,-€ p.P.\r\nBis 10 Tagen vor Abreise - 30%,mind.15,-€ p.P.\r\nBis 7 Tagen vor Abreise - 50%,mind.20,-€ p.P.\r\nAb 5 Tagen vor Abreise - 75%,mind.25,-€ p.P.\r\nBei Nichterscheinen zur Abfahrt - 100%"
+  },
+  {
+    "Carrier": "B/E-T",
+    "Name": "Eurotours Reise GmbH",
+    "Land": "Deutschland",
+    "Memo": "Rücktritt, Stornogebüren\r\nBis 22 Tagen vor Abreise - 50,-€\r\nAb 21 bis 15 Tagen vor Abreise - 15% mind.50,-€\r\nAb 14 bis   8 Tagen  - 35 % vom Gesamtpreis\r\nAb   7 bis   2 Tagen -  60 % vom Gesamtpreis\r\nVor  1 Tag oder Nichterscheinen - 100 % , das Geld wird nicht zurück erstattet."
+  },
+  {
+    "Carrier": "B/H",
+    "Name": "Hoffer GmbH",
+    "Land": "Deutschland",
+    "Memo": "Stornierung/Rücktritt:\r\nBis zu 7 Tagen vor Abfahrt - 25,00 €\r\nBis zu 5 Tagen vor Abfahrt - 30%\r\nBis zu 3 Tagen vor Abfahrt - 50%\r\nBis zu 1 Tag vor Abfahrt - 100%\r\nAchtung!\r\nReisende über Polen mit Paß von ehemalige GUS-Länder benötigen ein Transitvisum."
+  },
+  {
+    "Carrier": "B/Kr",
+    "Name": "Kraft GmbH",
+    "Land": "Deutschland",
+    "Memo": "Storno - Umbuchungen und Bearbeitungsgebühr - 12,-€\r\nStornierungen:\r\nbis 14 Tagen vor Abfahrt      12,00 €\r\nbis 10 Tagen vor Abfahrt      30,00 €\r\nbis  8 Tagen vor Abfahrt       20 %\r\nvon 7 bis 3 Tagen                  30 %\r\nvon 2 bis 1 Tagen                  50 %\r\nam Tag der Abfahrt               100 % vom Fahrpeis"
+  },
+  {
+    "Carrier": "B/V",
+    "Name": "Vektor Service Center GmbH",
+    "Land": "Deutschland",
+    "Memo": "Rücktritt / Stornogebühren\r\nBis zu 30 Tagen vor Reisebeginn - 0%\r\nBis zu 10 Tagen vor Reisebeginn - 15% des Reisepreises\r\nBis zu 03 Tagen vor Reisebeginn - 25%\r\n01 bis 03 Tagen vor Reisebeginn - 50%\r\n01 und Nichterscheinen zur Abfahrt - 100%\r\nBei Rücktritt nur der Rückreise - 20% des gesamten Fahrpreises abzüglich der Kosten  der einfachen Fahrt."
+  },
+  {
+    "Carrier": "B/vR",
+    "Name": "Reisedienst von Rahden",
+    "Land": "Deutschland",
+    "Memo": "Stornierungen/Umbuchung\r\nBuchungsänderung ist  bis zu einem Tag vor Abfahrt erlaubt.\r\nRückzahlung bis zwei Tage vor Abreisedatum wird 10% der unverwendeten Fahrkarte abgerechnet.\r\nBei Rücktritt am Abreisetag erfolgt keine Rückzahlung."
+  },
+  {
+    "Carrier": "B2",
+    "Name": "Belavia",
+    "Land": "Belarus",
+    "Memo": null
+  },
+  {
+    "Carrier": "Becker",
+    "Name": "Becker-Reisen GmbH",
+    "Land": "Deutschland",
+    "Memo": "Stornogebühren für den Reisenden bei einem Rücktritt von der Reise\r\n- 15% über 8 Tage vor der Abreise.\r\n- 25% 4 bis 8 Tage vor der Abreise\r\n- 45% 1 bis 4 Tage vor der Abreise \r\n- 100% am Abreisetag\r\nUmbuchung mehr als 3 Werktagen vor dem Reisetermin - 10,- €\r\nUmbuchung 3 bis 1 Werktagen vor dem Reisetermin - 40% des Fahrpreises\r\nUmbuchung am Abreisetag nicht möglich"
+  },
+  {
+    "Carrier": "BGT",
+    "Name": "BG tours GmbH",
+    "Land": "Deutschland",
+    "Memo": null
+  },
+  {
+    "Carrier": "BN",
+    "Name": "Britannia Airways Deutschland",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "BRO",
+    "Name": "BRO GmbH",
+    "Land": "Germany",
+    "Memo": "Rücktritt/ Stornogebühren:\r\nBis zum 30. Tag vor Reisebeginn - kostenfrei\r\nBis zum 10. Tag vor Reisebeginn - 15% \r\nBis zum 3. Tag vor Reisebeginn - 25 %\r\nab dem 1 bis zum 3. Tag - 50%\r\n1 Tag vor Reisebeginn bzw. Nichtanreise - 100%"
+  },
+  {
+    "Carrier": "BT",
+    "Name": "Air Baltic",
+    "Land": "Baltik",
+    "Memo": null
+  },
+  {
+    "Carrier": "C3",
+    "Name": "ICAR Airlines",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "C7",
+    "Name": "Special Cargo Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "C9",
+    "Name": "Cirrus Airlines",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "CL",
+    "Name": "Lufthansa Cityline",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "Clip",
+    "Name": "Clip GmbH",
+    "Land": "Deutschland",
+    "Memo": null
+  },
+  {
+    "Carrier": "CX",
+    "Name": "Cathay Pacific Airways",
+    "Land": null,
+    "Memo": null
+  },
+  {
+    "Carrier": "D7",
+    "Name": "Dinar Lineas Aereas",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "D9",
+    "Name": "Donavia",
+    "Land": "Rußland",
+    "Memo": null
+  },
+  {
+    "Carrier": "DC",
+    "Name": "Golden Air",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "DE",
+    "Name": "Condor",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "DERTOUR",
+    "Name": "DERTOUR GmbH & Co. KG",
+    "Land": "Deutschland",
+    "Memo": "Rücktritt, Stornogebühren\r\nbis 45.       Tagen vor Reisebeginn   15%\r\n44. bis 31. Tagen vor Reisebeginn   20%\r\n30. bis 22. Tagen vor Reisebeginn   30%\r\n21. bis 08. Tagen vor Reisebeginn   50%\r\n07. bis 03. Tagen vor Reisebeginn   60%\r\nab 2. Tag vor Reisebegin 80% des Reisepreises."
+  },
+  {
+    "Carrier": "DFDS",
+    "Name": "DFDS Tor Line GmbH",
+    "Land": "Deutschland",
+    "Memo": "Check-in in Lübeck  beginnt 3 Stunden vor Abfahrt \r\nHafen Lehmannkai\r\nD-23569 Lübeck / Luisenhof"
+  },
+  {
+    "Carrier": "DH",
+    "Name": "Atlantic Coast Airlines",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "DU",
+    "Name": "Hemus Air",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "E3",
+    "Name": "Domodedovo Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "E5",
+    "Name": "Samara Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "E9",
+    "Name": "AJT Air International",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "EW",
+    "Name": "Eurowings",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "F2",
+    "Name": "UNA - Southern Independent Air Company",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "F7",
+    "Name": "Volare Ukraine",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "FB",
+    "Name": "Bulgaria Air",
+    "Land": null,
+    "Memo": null
+  },
+  {
+    "Carrier": "FC",
+    "Name": "Tempelhof Express Airlines - TEX",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "Finnlines",
+    "Name": "Finnlines Passagierdienst",
+    "Land": "Deutschland",
+    "Memo": "Check-in in Travemünde beginnt in 3 Stunden vor Abfahrt\r\nFinnlines Passagierdienst / Häfen Travemünde-Skandinavienkai\r\nD-23570 Travemünde Tel.:04502/86170"
+  },
+  {
+    "Carrier": "FV",
+    "Name": "Pulkovo Aviation Enterprise",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "G5",
+    "Name": "Enkor Chelyabinsk Air Enterprise",
+    "Land": "Russian Federation",
+    "Memo": null
+  },
+  {
+    "Carrier": "G6",
+    "Name": "Volga Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "H5",
+    "Name": "Magadan Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "H6",
+    "Name": "Enkor Chelyabinsk Air Enterprise",
+    "Land": "Russian Federation",
+    "Memo": null
+  },
+  {
+    "Carrier": "HE",
+    "Name": "LGW - Luftfahrt Gesellschaft Walter",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "HF",
+    "Name": "Hapag Lloyd",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "HY",
+    "Name": "Uzbekistan Airways",
+    "Land": "Uzbekistan",
+    "Memo": null
+  },
+  {
+    "Carrier": "HZ",
+    "Name": "Sakhalinskie Aviatrassy - SAT",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "IQ",
+    "Name": "Augsburg Airways",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "J5",
+    "Name": "Aviaprima - Sochi Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "J6",
+    "Name": "Avcom - Aviation Commercial",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "K2",
+    "Name": "Kyrgystan Airlines",
+    "Land": "Kyrgystan",
+    "Memo": null
+  },
+  {
+    "Carrier": "K7",
+    "Name": "Sakha Avia",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "K8",
+    "Name": "Kaliningrad Avia Entreprise",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "KIL",
+    "Name": "Kuban Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "L8",
+    "Name": "Novosibirsk Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "LH",
+    "Name": "Lufthansa",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "Lisko",
+    "Name": "Lisco Baltic Service GmbH",
+    "Land": null,
+    "Memo": "LISCO Baltic Service GmbH\r\nOstruferhafen 15\r\nD-24149 Kiel\r\nTel.:+49(0)431/20976-480"
+  },
+  {
+    "Carrier": "LO",
+    "Name": "LOT Polish Airlines",
+    "Land": "Polen",
+    "Memo": null
+  },
+  {
+    "Carrier": "LT",
+    "Name": "LTU International Airways",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "OL",
+    "Name": "OLT - Ostfriesische Lufttransport",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "OMS",
+    "Name": "Omskavia",
+    "Land": "Russian",
+    "Memo": "Verkaufskonditionen:\r\nKinderermäßigung: bis 2 Jahre (INF) -90%, ab 2 bis 11 Jahre -50%\r\nUmbuchung: Vor TKT- Kostenloß, Nach TKT - ca.100,-€ + Bearbeitungsgebühren\r\nStornogebühr: Vor TKT - Kostenlos, Nach TKT - ca. 150,- € + Bearbeitungsgebühren\r\nHinterlegung (PTA): ca. 20,-€ in Deutschland, ca. 52,-€ in Omsk\r\nTAX: 25,- € pro Person (INF 6,25 €)\r\nFreigepäck: 20 kg.\r\nÜbergepäck: 5 €/kg"
+  },
+  {
+    "Carrier": "OS",
+    "Name": "Austrian Airlines",
+    "Land": "Österreich",
+    "Memo": null
+  },
+  {
+    "Carrier": "OstWest",
+    "Name": "Ost-West Reisen OHG",
+    "Land": "Deutschland",
+    "Memo": "Rücktritt, Stornogebühren\r\nBi s zu 4 Wochen vor Reisebeginn - 5 % des Gesamtpreises\r\nBis zu 3 Wochen vor Reisebeginn - 15 % des Gesamtpreises\r\nBis zu 2 Wochen vor Reisebeginn - 35 % des Gesamtpreises\r\nBis zu 1 Woche und danach fallen - 50 % des Gesamtpreises,als Stornokosten an.\r\nBei Nichterscheinen am Bus - 100 %"
+  },
+  {
+    "Carrier": "P2",
+    "Name": "TyumenAviaTrans",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "P7",
+    "Name": "East Line Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "PC",
+    "Name": "Continental Airways",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "PQ",
+    "Name": "Tashkent Aircraft Production Corporation",
+    "Land": "Uzbekistan",
+    "Memo": null
+  },
+  {
+    "Carrier": "PS",
+    "Name": "Ukraine International Airlines",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "QH",
+    "Name": "Kirkisstan Airlines",
+    "Land": "Kirkisstan",
+    "Memo": null
+  },
+  {
+    "Carrier": "R2",
+    "Name": "Orenburg Avia",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "R4",
+    "Name": "State Transport Company of Russia",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "RW",
+    "Name": "RAS Fluggesellschaft",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "RX",
+    "Name": "Avia Express",
+    "Land": null,
+    "Memo": null
+  },
+  {
+    "Carrier": "S3",
+    "Name": "San Air Company",
+    "Land": "Kazakstan",
+    "Memo": null
+  },
+  {
+    "Carrier": "S7",
+    "Name": "Siberia Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "Silija",
+    "Name": "Silija Line GmbH",
+    "Land": null,
+    "Memo": "Check-in in Rostock beginnt in 3 Stunden vor Abfahrt \r\nSILIJA LINE\r\nÜberseehafen\r\nD-18147 Rostock\r\nTel.: 0381/3504350"
+  },
+  {
+    "Carrier": "SQ",
+    "Name": "Singapore Airlines",
+    "Land": "Singapore",
+    "Memo": null
+  },
+  {
+    "Carrier": "ST",
+    "Name": "Germania Express",
+    "Land": "Germany",
+    "Memo": "Germania Express erstattet grundsätzlich keine bereits gezahlten Beträge, sollte ein Flug nicht in Anspruch genommen werden.\r\nBis 48 Stunden vor Abflug können Flugdatum und Flugzeit umgebucht werden, sofern der gewünschte Flug verfügbar ist. \r\nBis 12 Stunden vor Abflug können Namensänderung bzw. Übertragung der Flugberechtigung auf eine andere Person vorgenommen werden \r\nÄnderungen bereits getätigter Buchungen können über die Germania Express Hotline 01805-737 100 (€ 0,12/ Minute) erfolgen. \r\nEs wird eine Umbuchung- und Namensänderung gebühr von EUR 30,- pro Person und Flugstrecke erhoben. \r\nUm das Risiko gesundheitlicher Schäden zu vermeiden, können Neugeborene mit uns erst ab dem Alter von 7 Tagen fliegen. \r\nKinder unter 2 Jahren fliegen grundsätzlich kostenfrei (maßgeblich ist das Alter bei Antritt des Rückfluges). Dafür haben sie keinen Anspruch auf einen eigenen Sitzplatz und Freigepäck. \r\nWir weisen darauf hin, dass pro Erwachsenem nur ein Kind unter 2 Jahren mitgenommen werden darf. \r\nFreigepäck: 15 kg + 5 kg Handgepäck / Übergepäck: 5,- €  kg"
+  },
+  {
+    "Carrier": "SU",
+    "Name": "Aeroflot",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "Superfast",
+    "Name": "Superfast Ferries",
+    "Land": "Deutschland",
+    "Memo": "Check-in in Rostock beginnt in 3 Stunden vor Abfahrt \r\nSuperfast Ferries Rostock / Überseehafen\r\nD-18147 Rostock / Ost-West-Str.35 / Tel.: 0381 / 670 76 120"
+  },
+  {
+    "Carrier": "T6",
+    "Name": "Tavrey Aircompany",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "T7",
+    "Name": "Trans Asian Airlines",
+    "Land": "Kazakstan",
+    "Memo": null
+  },
+  {
+    "Carrier": "TT-Line",
+    "Name": "TT-Line GmbH & Co.",
+    "Land": null,
+    "Memo": "Check-in in Travemünde / Rostok  beginnt in 3 Stunden vor Abfahrt\r\n\r\nTT-Line GmbH & Co. Trawemünde\r\nHäfen Travemünde-Skandinavienkai\r\nD-23570 Travemünde\r\n\r\nTT-Line GmbH & Co. Rostock\r\nÜberseehafen\r\nD-18147 Rostock"
+  },
+  {
+    "Carrier": "U6",
+    "Name": "Ural Airlines - Uralskie Avialinii",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "UE",
+    "Name": "Trans European Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "UN",
+    "Name": "Transaero Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "US",
+    "Name": "US AIRWAYS",
+    "Land": "USA",
+    "Memo": null
+  },
+  {
+    "Carrier": "UZ",
+    "Name": "Tesis",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "V5",
+    "Name": "Vnukovo Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "V8",
+    "Name": "ATRAN - Aviatrans Cargo Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "V9",
+    "Name": "Bashkirian Airlines - Bashkirskjie Avialinii",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "VI",
+    "Name": "Volga Dnepr Airlines",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "VV",
+    "Name": "Aerosweet Airlines",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "W4",
+    "Name": "Aero Services Executive",
+    "Land": "Kazakstan",
+    "Memo": null
+  },
+  {
+    "Carrier": "X3",
+    "Name": "TuiFly",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "X5",
+    "Name": "Cronus Airlines",
+    "Land": "Greece",
+    "Memo": null
+  },
+  {
+    "Carrier": "X7",
+    "Name": "Chitaavia",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "X9",
+    "Name": "Khors Air",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "XF",
+    "Name": "Vladivostok Air",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  },
+  {
+    "Carrier": "XT",
+    "Name": "KLM Exel",
+    "Land": "Netherlands",
+    "Memo": null
+  },
+  {
+    "Carrier": "YP",
+    "Name": "Aero Lloyd",
+    "Land": "Germany",
+    "Memo": null
+  },
+  {
+    "Carrier": "Z6",
+    "Name": "Dnieproavia Aviation Company",
+    "Land": "Ukraine",
+    "Memo": null
+  },
+  {
+    "Carrier": "ZT",
+    "Name": "Voronezh Avia",
+    "Land": "Russian Federation (CIS)",
+    "Memo": null
+  }
+]

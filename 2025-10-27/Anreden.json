@@ -1,0 +1,22 @@
+[
+  {
+    "Anrede": "Firma",
+    "Order": 3,
+    "IsPrivat": false
+  },
+  {
+    "Anrede": "Frau",
+    "Order": 2,
+    "IsPrivat": true
+  },
+  {
+    "Anrede": "Herrn",
+    "Order": 1,
+    "IsPrivat": true
+  },
+  {
+    "Anrede": "Reisebüro",
+    "Order": 4,
+    "IsPrivat": false
+  }
+]

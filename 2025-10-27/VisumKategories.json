@@ -1,0 +1,307 @@
+[
+  {
+    "VisumTyp": "Arbeits",
+    "Kategorie": "ОР",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Arbeitsvisum",
+    "Kategorie": "ОР",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Arbeitvisum",
+    "Kategorie": "ОР",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Autotourism",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Auto-Tourism",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Autotourist",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Autourism",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Business",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business 1 Fach",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business 1 Jahr",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business 1Jahr",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business 2 Fach",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business FMS",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business mehr Fach",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business mehrfach",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business_Arbeit",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business_Direkt",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business_Telex",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business-d",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Business-T",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Mototourism",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Privat",
+    "Kategorie": "ОЧ",
+    "VisumTypKode": "Private"
+  },
+  {
+    "VisumTyp": "Privat 1 Fach",
+    "Kategorie": "ОЧ",
+    "VisumTypKode": "Private"
+  },
+  {
+    "VisumTyp": "Privat 2Mal",
+    "Kategorie": "ОЧ",
+    "VisumTypKode": "Private"
+  },
+  {
+    "VisumTyp": "Schulung",
+    "Kategorie": "ОУ",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Stud-Austausch",
+    "Kategorie": "ОУ",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Student",
+    "Kategorie": "ОУ",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Studentenvisum",
+    "Kategorie": "ОУ",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Studium",
+    "Kategorie": "ОУ",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Tourism",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Tourism 1 F.",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Tourism 1 Fach",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Tourism 1/2Jahres",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Tourism 1Fach",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Tourism 2 Fach",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Tourism 31",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Tourism LBG",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Tourism ЛБГ",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Transit",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Transit 1 Fach",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Transit 2 Fach",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Transit 2 Fah",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Transit 2 mal",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Transit 2Fah",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Transit 2mal",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Transit*2",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Turism 2 Fach",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "TURIST 1 FACH",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Turist 1FACH",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Автотуризм",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "ДЕЛОВАЯ",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "Работа по найму",
+    "Kategorie": "ОР",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Рел.Дела",
+    "Kategorie": "ОГ",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "Техобслуживание",
+    "Kategorie": "ОД",
+    "VisumTypKode": "Business"
+  },
+  {
+    "VisumTyp": "ТРАНЗИТ*1",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "ТРАНЗИТ*2",
+    "Kategorie": "ТР",
+    "VisumTypKode": "Transit"
+  },
+  {
+    "VisumTyp": "Туризм",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "ТУРИЗМ*1",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "ТУРИЗМ*2",
+    "Kategorie": "ОТ",
+    "VisumTypKode": "Tourist"
+  },
+  {
+    "VisumTyp": "Учёба",
+    "Kategorie": "ОУ",
+    "VisumTypKode": null
+  },
+  {
+    "VisumTyp": "ЧАСТНАЯ",
+    "Kategorie": "ОЧ",
+    "VisumTypKode": "Private"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "StammdatenID": 1,
+    "Name 1": "E.M.C. Logistics GmbH",
+    "Name 2": null,
+    "Strasse": "Flinschstr., 2-4",
+    "Postfach": null,
+    "PLZ": "60388",
+    "Ort": "Frankfurt am Main",
+    "Telefon": "+ 49 (0) 69 - 770 622 700",
+    "Telefax": "+ 49 (0) 69 - 770 622 760",
+    "Bank": "Commerzbank, Frankfurt/Main",
+    "Konto": "DE17 5004 0000 0570 3483 00",
+    "BLZ": "COBADEFFXXX",
+    "Briefkopf": true,
+    "Mwst_satz": 19,
+    "UmsSteuerID": "014 232 03043",
+    "Name3": null,
+    "Email": "info@vip-777.com",
+    "SteuerNr": "DE221309326",
+    "LicenseInfo": "CA21 5003 2910 E7CF",
+    "DefPostenId": null,
+    "KopfFussOption": 0,
+    "IBAN": "DE17 5004 0000 0570 3483 00",
+    "BIC_SWIFT": "COBADEFFXXX"
+  }
+]

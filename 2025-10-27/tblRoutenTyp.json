@@ -1,0 +1,12 @@
+[
+  {
+    "TypNr": "00",
+    "TypName": "Hauptroute",
+    "RoutenNr": null
+  },
+  {
+    "TypNr": "01",
+    "TypName": "Nebenroute",
+    "RoutenNr": null
+  }
+]

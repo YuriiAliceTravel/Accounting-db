@@ -1,0 +1,62 @@
+[
+  {
+    "ID": 1,
+    "Kuerzel": "Superfast Ferries",
+    "Text": "Superfast Ferries\r\n.03    21:30 Uhr      Rostock - Hanko\r\n-----------------------------------------------------------------\r\nReservierungsnummer:  ?????????\r\n-----------------------------------------------------------------\r\nBitte melden Sie sich\r\n.03   ab 19:00 - bis 20:30 Uhr im Überseehafen\r\n\r\nStornogebühren / Rücktritt durch den Reisender / Einzelreservierungen\r\nbis 31 Tage vor Reiseantritt   - kostenlos\r\n30 bis 08 Tage vor Reiseantritt   - 25 % des Ticketwertes\r\n07 bis 02 Tage vor Reiseantritt   - 50 % des Ticketwertes\r\nweniger als 02 Tage vor Reisebeginn und \r\nbei Nichtantritt   - 100 % des Ticketwertes"
+  },
+  {
+    "ID": 2,
+    "Kuerzel": "Finnlines Passagierdienst",
+    "Text": "Finnlines Passagierdienst\r\n.03     02:01 Uhr     Travemünde - Helsinki\r\n------------------------------------------------------------------------\r\nFinnlines Rechnungsnummer :        ????????\r\nFinnlines Reservierungsnummer:    ????????\r\n------------------------------------------------------------------------\r\nBitte melden Sie sich\r\n.03 ab 23:00 bis 24:00 Uhr im Hafen Travemünde-Skandinavienkai\r\n\r\nStornogebühren / Rücktritt durch den Reisender / Einzelreservierungen\r\nbis 31 Tage vor Reiseantritt   - kostenlos\r\n30 bis 16 Tage vor Reiseantritt   - 25 % des Ticketwertes\r\n15 bis 03 Tage vor Reiseantritt   - 55 % des Ticketwertes\r\nweniger als 03 Tage vor Reisebeginn und \r\nbei Nichtantritt   - 100 % des Ticketwertes"
+  },
+  {
+    "ID": 3,
+    "Kuerzel": "Busreisen",
+    "Text": "Busreisen \r\nÄnderungen vorbehalten!!!\r\n1 Tag vor Reisebeginn ist der Fahrgast verpflichtet Abfahrtzeit, und Buskennzeichen Telefonisch nochmals genauer zu erfragen. Tel.:"
+  },
+  {
+    "ID": 4,
+    "Kuerzel": "DFDS Tor Line",
+    "Text": "DFDS Tor Line / M/S MERMAID 2 / M/S VILNIUS\r\nYOUR CABINNUMBER   \r\n------------------------------------------------------------\r\nBitte melden Sie sich\r\n05.12.03   ab 02:00 - bis 04:00 Uhr in Lübeck / im Hafen Lehmannkai 1\r\n\r\nStornogebühren / Rücktritt durch den Reisender / Einzelreservierungen\r\nbis 31 Tage vor Reiseantritt   - kostenlos\r\n30 bis 16 Tage vor Reiseantritt   - 25 % des Ticketwertes\r\n15 bis 03 Tage vor Reiseantritt   - 55 % des Ticketwertes\r\nweniger als 03 Tage vor Reisebeginn und \r\nbei Nichtantritt   - 100 % des Ticketwertes"
+  },
+  {
+    "ID": 5,
+    "Kuerzel": "RKV nicht in Anspruch",
+    "Text": "------------ ACHTUNG ---------- ACHTUNG ---------- ACHTUNG ------------\r\nIn Krankenheitsfall kann die Reisekrankenversicherung nicht in Anspruch\r\ngenommen werden."
+  },
+  {
+    "ID": 6,
+    "Kuerzel": "Sirena",
+    "Text": "Preis bis auf Wiederruf!\r\nAngegebene Zeiten sind vorbehaltlich. Bis zum Ausstellungsdatum der Tickets können die oben gennanten Flugpreise von der Fluggesellschaft geändert werden. Durch Kursschwankungen kann der Flugpreis sich ebenfalls ändern."
+  },
+  {
+    "ID": 7,
+    "Kuerzel": "Germania Express",
+    "Text": "Germania Express erstattet grundsätzlich keine bereits gezahlten Beträge, sollte ein Flug nicht in Anspruch genommen werden.\r\nBis 48 Stunden vor Abflug können Flugdatum und Flugzeit umgebucht werden, sofern der gewünschte Flug verfügbar ist. \r\nBis 12 Stunden vor Abflug können Namensänderung bzw. Übertragung der Flugberechtigung auf eine andere Person \r\nvorgenommen werden \r\nÄnderungen bereits getätigter Buchungen können über die Germania Express Hotline 01805-737 100 (€ 0,12/ Minute) erfolgen. \r\nEs wird eine Umbuchung- und Namensänderung gebühr von EUR 30,- pro Person und Flugstrecke erhoben. \r\nUm das Risiko gesundheitlicher Schäden zu vermeiden, können Neugeborene mit uns erst ab dem Alter von 7 Tagen fliegen. \r\nKinder unter 2 Jahren fliegen grundsätzlich kostenfrei (maßgeblich ist das Alter bei Antritt des Rückfluges). Dafür haben sie keinen Anspruch auf einen eigenen Sitzplatz und Freigepäck. \r\nWir weisen darauf hin, dass pro Erwachsenem nur ein Kind unter 2 Jahren mitgenommen werden darf. \r\nFreigepäck: 20 kg + 5 kg Handgepäck / Übergepäck: 5,- €  kg"
+  },
+  {
+    "ID": 8,
+    "Kuerzel": "Reservierung / Germania Express",
+    "Text": "Zahlungsweg / Einmalige Lastschrift\r\nKontoinhaber TSC Touristik Center GmbH\r\nKonto Nr.: 259100\r\nBLZ: 40163720\r\nVB Nordmünsterlan eG"
+  },
+  {
+    "ID": 9,
+    "Kuerzel": "Time Limit",
+    "Text": "Time Limit - 25 Tage (ab .04)\r\nPreis: ,00 EUR (Rabatt -,00 EUR) = ,00 EUR + Tax\r\n(bis auf Widerruf)."
+  },
+  {
+    "ID": 10,
+    "Kuerzel": "PTA - OVB",
+    "Text": "Tickethinterlegung in Russland:\r\nKrasnyj Prospekt 38, Nowosibirsk\r\nTel.:3832 - 223322 Ticketabholung nur nach Tel.Absprache!"
+  },
+  {
+    "ID": 11,
+    "Kuerzel": "PTA-OMS",
+    "Text": "Tickethinterlegung in Russland:\r\nUliza Barrikadnaja 2, Omsk\r\nTel.:3812 - 246513 Ticketabholung nur nach Tel.Absprache!"
+  },
+  {
+    "ID": 12,
+    "Kuerzel": "MWR",
+    "Text": "Meiers Weltreisen"
+  }
+]
